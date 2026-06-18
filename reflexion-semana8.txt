@@ -1,0 +1,8 @@
+La seguridad digital es fundamental para proteger plataformas comunitarias porque garantiza que la información de los usuarios se mantenga privada y segura. 
+En espacios participativos, los datos personales y las credenciales son muy sensibles y deben estar protegidos contra accesos no autorizados. 
+Si no se aplican buenas prácticas, la confianza de la comunidad puede verse afectada y los procesos colectivos pueden quedar vulnerables. 
+El uso de sistemas abiertos como Linux permite mayor control y transparencia, pero también exige responsabilidad en la administración. 
+Proteger contraseñas, actualizar software y limitar accesos son medidas básicas que fortalecen la seguridad. 
+Además, registrar actividades ayuda a detectar incidentes y responder rápidamente. 
+La seguridad digital no solo protege la información, sino que también asegura la continuidad de los proyectos comunitarios. 
+En conclusión, cuidar la seguridad es cuidar la participación y la confianza de la comunidad.
